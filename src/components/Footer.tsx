@@ -114,7 +114,7 @@ const Footer: React.FC = () => {
                     +91 8209028234
                   </p>
                   <p className="hover:text-white transition-colors">
-                    Ahmedabad, Gujarat
+                    India
                   </p>
                 </div>
               </div>
